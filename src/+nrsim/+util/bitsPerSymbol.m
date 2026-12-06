@@ -9,6 +9,6 @@ switch upper(string(modulation))
     case "256QAM",    Qm = 8;
     case "1024QAM",   Qm = 10;
     otherwise
-        error('nrsim:badModulation", "Unknown modulatoin "%s".', modulation);
+        error("nrsim:badModulation", "Unknown modulation ""%s"".", modulation);
 end
 end
